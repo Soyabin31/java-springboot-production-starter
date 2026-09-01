@@ -2,12 +2,15 @@ package com.swadhin.catalog.config;
 
 import com.swadhin.catalog.entity.Product;
 import com.swadhin.catalog.repository.ProductRepository;
+
+import lombok.Builder;
 import lombok.RequiredArgsConstructor;
 import org.springframework.boot.CommandLineRunner;
 import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;
 
 import java.math.BigDecimal;
+
 
 @Configuration
 @RequiredArgsConstructor
