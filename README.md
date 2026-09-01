@@ -1,6 +1,6 @@
 # Java Spring Boot Production Starter
 
-A production-style REST API built with Java 21 and Spring Boot.
+A production-style REST API built with Java 23 and Spring Boot.
 
 The project demonstrates the fundamentals expected from a senior backend engineer: layered architecture, REST API design, validation, PostgreSQL persistence, JWT authentication, exception handling, pagination, testing, Docker and application observability.
 
@@ -73,7 +73,7 @@ Protected API
 
 ### Prerequisites
 
-- JDK 21
+- JDK 23
 - Maven 3.9+
 - Docker Desktop
 
